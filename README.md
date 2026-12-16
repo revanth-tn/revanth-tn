@@ -14,4 +14,4 @@ Python · FastAPI · LangGraph · LangChain · RAG · PostgreSQL (pgvector) · R
 | [AI-Powered-PR-Review-System](https://github.com/revanth-tn/AI-Powered-PR-Review-System) | Automated pull-request review: GitHub client, pluggable reviewers, scoring and validation |
 
 ### 📚 Currently learning
-System design (Advent of System Design) · Kubernetes · DSA
+DSA · System design · Devops
