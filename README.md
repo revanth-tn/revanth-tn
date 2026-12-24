@@ -4,7 +4,7 @@
 I build LLM-powered agents and scalable backend services, and I learn by building things end to end.
 
 ### 🔧 Tech
-Python · FastAPI · LangGraph · LangChain · RAG · PostgreSQL (pgvector) · Redis · SQLAlchemy · Alembic · Docker · Kubernetes · Locust · Ingnix
+Python · FastAPI · LangGraph · LangChain · RAG · PostgreSQL (pgvector) · Redis · SQLAlchemy · Alembic · Docker · Kubernetes · Locust · Ingnix · Azure · AWS · MCP
 
 ### 🚀 Featured projects
 | Project | What it shows |
